@@ -6,10 +6,12 @@ workflows:
     '.github/workflows/android.yml':
         - 'actions/checkout@v3.7.0'
         - 'actions/setup-java@v3.14.2'
-        - 'github/gh-actions-lock@verify/v0.5.1'
     '.github/workflows/publish-release.yml':
         - 'actions/checkout@v3.7.0'
         - 'actions/setup-java@v3.14.2'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v3.7.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v3.7.0':
         ref: 'v3.7.0'
